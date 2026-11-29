@@ -25,6 +25,6 @@ model.fit(X_train, y_train)
 os.makedirs("model", exist_ok=True)
 joblib.dump(
     {"model": model, "category_mappings": category_mappings},
-    "model/dimond_model.joblib",
+    "model/diamond_model.joblib",
 )
 print(f"best model {best_model} is saved")
